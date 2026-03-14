@@ -1,9 +1,9 @@
 const mineflayer = require('mineflayer')
 function createBot () {
 const bot = mineflayer.createBot({
-  host: 'TurtleKhmer.aternos.me', //ACA VA LA IP DE TU SERVIDOR  // SERVER IP
-  username: '.BOT', // ACA VA EL NOMBRE DEL BOT  // BOT NAME
-  port: 40497, // PUERTO DEL SERVIDOR // SERVER PORT
+  host: 'TurtleS1.aternos.me', //ACA VA LA IP DE TU SERVIDOR  // SERVER IP
+  username: 'TurtleMC', // ACA VA EL NOMBRE DEL BOT  // BOT NAME
+  port: 19410, // PUERTO DEL SERVIDOR // SERVER PORT
   version: '1.16.5',
 })
 
